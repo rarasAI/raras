@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.rarasAI/raras",
+  "description": "Disease Twin — Brazilian rare-disease knowledge graph (10,468 diseases). Each disease is an addressable digital twin (disease://{orphaCode}) with genes, HPO phenotypes, SUS coverage, trials, literature-mined treatments and provenance. PT-BR first, source-grounded, never diagnoses.",
+  "version": "0.2.0",
+  "websiteUrl": "https://raras.org/mcp",
+  "repository": {
+    "url": "https://github.com/rarasAI/raras",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://raras.org/api/mcp"
+    }
+  ]
+}
